@@ -4,6 +4,12 @@
     width: 100%;
     height: 100%;
   }
+  .myLogo img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
   .content-in-main-page {
     display: flex;
     align-items: center;
